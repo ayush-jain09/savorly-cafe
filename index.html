@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Savorly | Modern Restaurant & Cafe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar d-none d-lg-block">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div class="top-info">
+      <span><i class="fa-solid fa-clock"></i> Mon - Sun: 9:00 AM - 11:00 PM</span>
+      <span><i class="fa-solid fa-location-dot"></i> 24 Maple Street, Downtown</span>
+    </div>
+    <div class="top-social">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Savor<span>ly</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a href="#reserve" class="btn btn-reserve">Book a Table</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero d-flex align-items-center" id="home">
+  <div class="hero-overlay"></div>
+  <div class="container position-relative">
+    <div class="row justify-content-center text-center">
+      <div class="col-lg-8" data-aos>
+        <span class="hero-tag">Welcome to Savorly</span>
+        <h1 class="hero-title">Fresh Flavors,<br>Crafted with Passion</h1>
+        <p class="hero-text">A cozy neighborhood restaurant serving seasonal dishes made from locally-sourced ingredients, blending comfort with creativity in every plate.</p>
+        <div class="hero-btns">
+          <a href="#menu" class="btn btn-primary-custom">View Our Menu</a>
+          <a href="#reserve" class="btn btn-outline-custom">Reserve a Table</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-down"><i class="fa-solid fa-chevron-down"></i></a>
+</header>
+
+<!-- Stats Strip -->
+<section class="stats-strip">
+  <div class="container">
+    <div class="row text-center g-4">
+      <div class="col-6 col-md-3">
+        <h3><span class="counter" data-target="12">0</span>+</h3>
+        <p>Years of Experience</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h3><span class="counter" data-target="48">0</span></h3>
+        <p>Signature Dishes</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h3><span class="counter" data-target="9500">0</span>+</h3>
+        <p>Happy Customers</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h3><span class="counter" data-target="15">0</span></h3>
+        <p>Awards Won</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&auto=format&fit=crop&q=80" alt="Chef preparing food" class="img-fluid rounded-4 about-img-main">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&auto=format&fit=crop&q=80" alt="Plated dish" class="img-fluid rounded-4 about-img-small">
+          <div class="about-badge">
+            <i class="fa-solid fa-award"></i>
+            <div>
+              <strong>Since 2012</strong>
+              <span>Awarded Best Cafe</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">Where Every Dish Tells<br>a Story of Passion</h2>
+        <p class="section-text">
+          Founded in 2012, Savorly began as a small family kitchen with one goal: to bring people together
+          around honest, delicious food. Today we blend traditional recipes with modern technique, sourcing
+          ingredients from local farms every morning.
+        </p>
+        <div class="row g-3 my-3">
+          <div class="col-sm-6">
+            <div class="feature-item">
+              <i class="fa-solid fa-leaf"></i>
+              <span>Farm Fresh Ingredients</span>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="feature-item">
+              <i class="fa-solid fa-utensils"></i>
+              <span>Expert Chef Team</span>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="feature-item">
+              <i class="fa-solid fa-mug-hot"></i>
+              <span>Cozy Atmosphere</span>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="feature-item">
+              <i class="fa-solid fa-truck"></i>
+              <span>Fast Home Delivery</span>
+            </div>
+          </div>
+        </div>
+        <a href="#menu" class="btn btn-primary-custom mt-2">Explore Menu</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Menu -->
+<section class="menu-section" id="menu">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-tag">Our Menu</span>
+      <h2 class="section-title">Popular Dishes</h2>
+      <p class="section-text mx-auto" style="max-width:600px;">Handpicked favorites, made fresh daily with seasonal ingredients and a whole lot of love.</p>
+    </div>
+
+    <ul class="nav nav-pills justify-content-center menu-tabs mb-5" role="tablist">
+      <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#starters">Starters</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#mains">Main Course</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#desserts">Desserts</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#drinks">Drinks</button></li>
+    </ul>
+
+    <div class="tab-content">
+      <div class="tab-pane fade show active" id="starters">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=150&auto=format&fit=crop&q=80" alt="Bruschetta">
+              <div class="menu-item-info">
+                <div class="d-flex justify-content-between"><h5>Garden Bruschetta</h5><span class="price">$8.50</span></div>
+                <p>Toasted sourdough, cherry tomatoes, basil, olive oil</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=150&auto=format&fit=crop&q=80" alt="Soup">
+              <div class="menu-item-info">
+                <div class="d-flex justify-content-between"><h5>Roasted Tomato Soup</h5><span class="price">$7.00</span></div>
+                <p>Slow-roasted tomatoes, cream, fresh herbs</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=150&auto=format&fit=crop&q=80" alt="Salad">
+              <div class="menu-item-info">
+                <div class="d-flex justify-content-between"><h5>Citrus Kale Salad</h5><span class="price">$9.00</span></div>
+                <p>Baby kale, orange segments, almonds, feta</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=150&auto=format&fit=crop&q=80" alt="Calamari">
+              <div class="menu-item-info">
+                <div class="d-flex justify-content-between"><h5>Crispy Calamari</h5><span class="price">$11.50</span></div>
+                <p>Lightly fried, lemon aioli, chili flakes</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="mains">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=150&auto=format&fit=crop&q=80" alt="Steak">
+              <div class="menu-item-info">
+                <div class="d-flex justify-content-between"><h5>Grilled Ribeye Steak</h5><span class="price">$28.00</span></div>
+                <p>10oz ribeye, roasted potatoes, garlic butter</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=150&auto=format&fit=crop&q=80" alt="Pasta">
+              <div class="menu-item-info">
+                <div class="d-flex justify-content-between"><h5>Truffle Mushroom Pasta</h5><span class="price">$19.50</span></div>
+                <p>Handmade tagliatelle, wild mushrooms, truffle oil</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=150&auto=format&fit=crop&q=80" alt="Salmon">
+              <div class="menu-item-info">
+                <div class="d-flex justify-content-between"><h5>Pan-Seared Salmon</h5><span class="price">$24.00</span></div>
+                <p>Herb crust, lemon butter sauce, asparagus</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=150&auto=format&fit=crop&q=80" alt="Burger">
+              <div class="menu-item-info">
+                <div class="d-flex justify-content-between"><h5>Savorly Signature Burger</h5><span class="price">$16.00</span></div>
+                <p>Angus beef, aged cheddar, caramelized onion</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="desserts">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=150&auto=format&fit=crop&q=80" alt="Cake">
+              <div class="menu-item-info">
+                <div class="d-flex justify-content-between"><h5>Molten Chocolate Cake</h5><span class="price">$9.50</span></div>
+                <p>Warm chocolate cake, vanilla bean ice cream</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=150&auto=format&fit=crop&q=80" alt="Cheesecake">
+              <div class="menu-item-info">
+                <div class="d-flex justify-content-between"><h5>New York Cheesecake</h5><span class="price">$8.00</span></div>
+                <p>Classic baked cheesecake, berry compote</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="drinks">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=150&auto=format&fit=crop&q=80" alt="Coffee">
+              <div class="menu-item-info">
+                <div class="d-flex justify-content-between"><h5>House Espresso</h5><span class="price">$4.00</span></div>
+                <p>Single origin beans, roasted in-house</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=150&auto=format&fit=crop&q=80" alt="Mocktail">
+              <div class="menu-item-info">
+                <div class="d-flex justify-content-between"><h5>Citrus Mint Cooler</h5><span class="price">$6.50</span></div>
+                <p>Fresh mint, lime, soda, seasonal fruit</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-tag">Gallery</span>
+      <h2 class="section-title">A Taste of Our Ambiance</h2>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-md-4">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=500&auto=format&fit=crop&q=80" alt="Restaurant interior">
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=500&auto=format&fit=crop&q=80" alt="Table setting">
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500&auto=format&fit=crop&q=80" alt="Dish closeup">
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=500&auto=format&fit=crop&q=80" alt="Chef cooking">
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=500&auto=format&fit=crop&q=80" alt="Bar area">
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?w=500&auto=format&fit=crop&q=80" alt="Dessert plating">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonial-section" id="testimonials">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-tag">Testimonials</span>
+      <h2 class="section-title text-white">What Our Guests Say</h2>
+    </div>
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row justify-content-center">
+            <div class="col-lg-7 text-center">
+              <i class="fa-solid fa-quote-left quote-icon"></i>
+              <p class="testimonial-text">"Absolutely incredible experience from start to finish. The ambiance, the service, and the food were all top notch. The truffle pasta is a must-try!"</p>
+              <img src="https://randomuser.me/api/portraits/women/65.jpg" class="testimonial-avatar" alt="Client">
+              <h6>Sarah Mitchell</h6>
+              <span>Food Blogger</span>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-lg-7 text-center">
+              <i class="fa-solid fa-quote-left quote-icon"></i>
+              <p class="testimonial-text">"Savorly has become our go-to spot for celebrations. Every dish feels handcrafted, and the staff always makes us feel welcome."</p>
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" class="testimonial-avatar" alt="Client">
+              <h6>David Rodriguez</h6>
+              <span>Regular Guest</span>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-lg-7 text-center">
+              <i class="fa-solid fa-quote-left quote-icon"></i>
+              <p class="testimonial-text">"The best brunch in town, hands down. Great coffee, cozy seating, and a menu that changes just enough to keep things exciting."</p>
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" class="testimonial-avatar" alt="Client">
+              <h6>Emily Chen</h6>
+              <span>Local Guide</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-dots">
+        <button data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+        <button data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+        <button data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Reservation CTA -->
+<section class="reserve-section" id="reserve">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5">
+        <span class="section-tag">Reserve a Table</span>
+        <h2 class="section-title">Book Your Table<br>in Advance</h2>
+        <p class="section-text">Reserve your spot for an unforgettable dining experience. Walk-ins are welcome, but we recommend booking ahead for weekends and special occasions.</p>
+        <div class="d-flex align-items-center gap-3 mt-4">
+          <div class="reserve-icon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <span>Call us to reserve</span>
+            <h5>+1 (555) 234-7890</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <form class="reserve-form" id="reserveForm">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control" placeholder="John Doe" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" placeholder="+1 (555) 000-0000" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Date</label>
+              <input type="date" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Time</label>
+              <input type="time" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Guests</label>
+              <select class="form-select" required>
+                <option value="">Select guests</option>
+                <option>1 Person</option>
+                <option>2 People</option>
+                <option>3-4 People</option>
+                <option>5+ People</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Occasion</label>
+              <input type="text" class="form-control" placeholder="Birthday, Anniversary...">
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary-custom w-100">Confirm Reservation</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-tag">Get in Touch</span>
+      <h2 class="section-title">Contact Us</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="contact-card">
+          <i class="fa-solid fa-location-dot"></i>
+          <h5>Visit Us</h5>
+          <p>24 Maple Street, Downtown, NY 10001</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="contact-card">
+          <i class="fa-solid fa-envelope"></i>
+          <h5>Email Us</h5>
+          <p>hello@savorly-restaurant.com</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="contact-card">
+          <i class="fa-solid fa-phone"></i>
+          <h5>Call Us</h5>
+          <p>+1 (555) 234-7890</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <h3 class="footer-logo">Savor<span>ly</span></h3>
+        <p>Bringing people together through food since 2012. Fresh, local, and made with heart.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-yelp"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6>Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-6">
+        <h6>Opening Hours</h6>
+        <ul class="footer-links">
+          <li>Mon - Fri: 9:00 AM - 11:00 PM</li>
+          <li>Sat - Sun: 10:00 AM - 12:00 AM</li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h6>Newsletter</h6>
+        <p>Subscribe for exclusive offers and updates.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email" required>
+          <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <hr>
+    <div class="text-center footer-bottom">
+      <p>&copy; 2026 Savorly Restaurant. All Rights Reserved. Designed by AJ Designs <i class="fa-solid fa-heart"></i> for demo purposes.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#home" class="back-to-top"><i class="fa-solid fa-arrow-up"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
